@@ -1,11 +1,12 @@
 import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-product',
-  imports: [],
+  standalone: true,
+  imports: [CommonModule],
   templateUrl: './product.html',
-  styleUrl: './product.scss'
+  styleUrls: ['./product.scss']
 })
-export class Product {
+export class ProductComponent {}
 
-}

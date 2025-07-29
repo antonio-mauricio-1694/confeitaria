@@ -1,11 +1,17 @@
 import { Component } from '@angular/core';
+import { HeroComponent } from '../../components/hero/hero'; 
+import { AboutComponent } from '../../components/about/about'; 
+import { ProductComponent } from '../product/product'; 
 
 @Component({
   selector: 'app-home',
-  imports: [],
+  standalone: true,
   templateUrl: './home.html',
-  styleUrl: './home.scss'
+  styleUrls: ['./home.scss'],
+  imports: [
+    HeroComponent,
+    AboutComponent,
+    ProductComponent // <- Isso resolve o erro de "app-product"
+  ]
 })
-export class Home {
-
-}
+export class HomeComponent {}

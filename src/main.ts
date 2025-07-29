@@ -1,8 +1,12 @@
-import { bootstrapApplication } from '@angular/platform-browser';
-import { Home } from './app/pages/home/home'; // caminho real do HomeComponent
-import { provideRouter } from '@angular/router';
-import { routes } from './app/app.routes';
 
-bootstrapApplication(Home, {
+import 'zone.js'; 
+
+import { bootstrapApplication } from '@angular/platform-browser';
+import { provideRouter } from '@angular/router';
+
+import { routes } from './app/app.routes';
+import { App} from './app/app'; // ou HomeComponent se for o principal
+
+bootstrapApplication(App, {
   providers: [provideRouter(routes)],
 });

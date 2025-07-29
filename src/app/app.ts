@@ -5,6 +5,7 @@ import { HeroComponent } from './components/hero/hero';
 import { AboutComponent } from './components/about/about';
 import { ProductComponent } from './pages/product/product';
 import { ServicesComponent } from './pages/services/services';
+import { ContactComponent } from './pages/contact/contact';
 
 
 
@@ -17,7 +18,8 @@ import { ServicesComponent } from './pages/services/services';
     HeroComponent,
    ServicesComponent,
     AboutComponent,
-    ProductComponent
+    ProductComponent,
+    ContactComponent 
   ],
   templateUrl: './app.html',
   styleUrls: ['./app.scss'] 

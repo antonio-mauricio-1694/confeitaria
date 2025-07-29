@@ -1,1 +1,20 @@
-<p>contact works!</p>
+<section class="contact-section text-center py-5">
+  <p class="subtitle">// CONTATE-NOS
+</p>
+  <h2 class="title">Se você tiver alguma dúvida,<br />Entre em contato conosco</h2>
+
+  <p class="desc">
+  O formulário enviado via WhatsApp. Preencha abaixo e clique em enviar.
+  </p>
+
+  <form class="form-container" (ngSubmit)="enviarWhatsApp()">
+    <div class="form-row">
+      <input type="text" class="form-control" placeholder="Name" [(ngModel)]="nome" name="nome" required />
+      <input type="email" class="form-control" placeholder="Email" [(ngModel)]="email" name="email" required />
+    </div>
+    <input type="text" class="form-control" placeholder="assunto" [(ngModel)]="assunto" name="assunto" required />
+    <textarea class="form-control" rows="5" placeholder="mensagem" [(ngModel)]="mensagem" name="mensagem" required></textarea>
+    <button type="submit" class="btn-enviar">Enviar mensagem</button>
+  </form>
+</section>
+

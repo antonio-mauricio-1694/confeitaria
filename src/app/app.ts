@@ -4,6 +4,9 @@ import { NavbarComponent } from './components/navbar/navbar';
 import { HeroComponent } from './components/hero/hero';
 import { AboutComponent } from './components/about/about';
 import { ProductComponent } from './pages/product/product';
+import { ServicesComponent } from './pages/services/services';
+
+
 
 @Component({
   selector: 'app-root',
@@ -12,11 +15,12 @@ import { ProductComponent } from './pages/product/product';
     RouterOutlet,
     NavbarComponent,
     HeroComponent,
+   ServicesComponent,
     AboutComponent,
     ProductComponent
   ],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
+  styleUrls: ['./app.scss'] 
 })
 export class App {
   protected readonly title = signal('confeitaria-app');

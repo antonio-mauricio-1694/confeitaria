@@ -19,7 +19,7 @@ export class ContactComponent {
   mensagem = '';
 
   enviarWhatsApp() {
-    const numero = '5586994054954'; // <- coloca o número da confeitaria aqui
+    const numero = '5585996265952'; // <- coloca o número da confeitaria aqui
     const texto = `*Contato pelo site:*
 Nome: ${this.nome}
 Email: ${this.email}

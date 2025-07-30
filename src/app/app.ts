@@ -6,7 +6,7 @@ import { AboutComponent } from './components/about/about';
 import { ProductComponent } from './pages/product/product';
 import { ServicesComponent } from './pages/services/services';
 import { ContactComponent } from './pages/contact/contact';
-
+import { FooterComponent } from './components/footer/footer';
 
 
 @Component({
@@ -19,7 +19,8 @@ import { ContactComponent } from './pages/contact/contact';
    ServicesComponent,
     AboutComponent,
     ProductComponent,
-    ContactComponent 
+    ContactComponent ,
+    FooterComponent
   ],
   templateUrl: './app.html',
   styleUrls: ['./app.scss'] 

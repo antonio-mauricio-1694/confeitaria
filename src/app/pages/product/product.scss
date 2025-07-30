@@ -30,10 +30,19 @@
       transform: translateY(-5px);
     }
 
-    .card-img-top {
-      height: 230px;
-      object-fit: cover;
-    }
+   .card-img-top {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 0.5rem;
+}
+.card-title {
+  font-size: 0.8rem;
+}
+.card-text {
+  font-size: 0.75rem;
+}
 
     .badge {
       background-color: #fff8ef;
@@ -63,6 +72,7 @@
 .produtos-section.bg-light {
   background-color: #fff8ef !important;
 }
+
 
 
 

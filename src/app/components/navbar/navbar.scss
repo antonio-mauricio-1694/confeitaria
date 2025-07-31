@@ -1,0 +1,40 @@
+.navbar {
+  border-radius: 1rem;
+  
+}
+
+.nav-link {
+  color: #555;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+
+  &.active {
+    color: #d63384; // rosa doce
+    border-bottom: 2px solid #d63384;
+  }
+
+  &:hover {
+    color: #b03a7c;
+  }
+}
+.navbar-brand img {
+  height: 40px;
+  object-fit: contain;
+}
+.navbar-custom {
+  background-color: #f48fb1; // rosa chiclete
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+}
+
+.stylish-font {
+  font-family: 'Pacifico', cursive;
+  font-size: 1.5rem;
+}
+.stylish-font {
+   font-family: 'Pacifico', cursive;
+  font-size: 2.8rem; 
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+  white-space: nowrap;
+}
+

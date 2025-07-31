@@ -1,0 +1,33 @@
+.footer-container {
+  background-color: #1c1b1b;
+
+  h5 {
+    color: #fff;
+    margin-bottom: 1rem;
+  }
+
+  ul li {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+  }
+
+  .text-pink {
+    color: #e83e8c;
+  }
+
+  i {
+    color: #e83e8c;
+  }
+}
+.footer-social-icons{
+  a {
+    color: #e83e8c;
+    font-size: 20px;
+    margin-right: 12px;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: #fff;
+    }
+  }
+}

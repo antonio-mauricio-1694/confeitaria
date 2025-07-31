@@ -1,0 +1,33 @@
+.about-section {
+  background-color:#fff8ef ;
+
+  .text-rosa {
+    color: #e83e8c;
+  }
+
+  .img-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .img-back {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1;
+  }
+
+  .img-front {
+    width: 60%;
+    position: absolute;
+    bottom: -30px;
+    left: 58%;
+    border-radius: 10px;
+    border: 10px solid white;
+    z-index: 2;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  }
+}
+

@@ -1,0 +1,78 @@
+.produtos-section {
+  background-color: #f5edd5; // Rosa clarinho de fundo
+  padding: 4rem 1rem;
+  text-align: center;
+
+  p {
+    color: #e83e8c; // Rosa escuro no subtítulo (antes era dourado)
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  h2 {
+    color: #222;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 3rem;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .card {
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: translateY(-5px);
+    }
+
+   .card-img-top {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 0.5rem;
+}
+.card-title {
+  font-size: 0.8rem;
+}
+.card-text {
+  font-size: 0.75rem;
+}
+
+    .badge {
+      background-color: #fff8ef;
+      color: #e83e8c;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.4em 0.8em;
+      border-radius: 0.5rem;
+    }
+
+    .card-title {
+      color: #e83e8c;
+      font-weight: bold;
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    .card-text {
+      color: #fff8ef;
+      font-size: 0.95rem;
+    }
+  }
+}
+.text-warning {
+  color: #e83e8c !important;
+}
+.produtos-section.bg-light {
+  background-color: #fff8ef !important;
+}
+
+
+
+
